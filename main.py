@@ -1,4 +1,4 @@
-"""CSV column count: count fields per line, honoring quoted commas."""
+"""CSV column count: one field count per line, quotes honored."""
 
 import os
 import re
